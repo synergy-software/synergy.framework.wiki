@@ -49,3 +49,4 @@ The most commonly occuring exception in .NET world is `NullReferenceException`. 
 - 80% (maybe 90%) of our code assumes that argument, property or variable is `[NotNull]` (should never be null)
 - Nullable arguments should always be marked with `[CanBeNull]` attribute
 
+TBD - not finished yet
